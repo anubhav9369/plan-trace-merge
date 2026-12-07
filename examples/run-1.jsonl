@@ -1,0 +1,4 @@
+{"step_id": "s1", "ts": "2026-12-07T09:00:00Z", "modality": "text", "kind": "start", "ref": "plan.json", "note": "run started"}
+{"step_id": "s2", "ts": "2026-12-07T09:00:10Z", "modality": "text", "kind": "read", "ref": "summary.txt", "note": "read the plan summary"}
+{"step_id": "s2", "ts": "2026-12-07T09:00:12Z", "modality": "image", "kind": "screenshot", "ref": "s2.png", "note": "screenshot of the summary"}
+{"step_id": "s3", "ts": "2026-12-07T09:00:20Z", "modality": "text", "kind": "send", "ref": "receipt.txt", "note": "sent the summary to the team list"}
